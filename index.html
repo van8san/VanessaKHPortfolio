@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vanessa Kamaniya Hasan — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <a class="nav__logo" href="#top">Vanessa Kamaniya Hasan</a>
+    <nav class="nav__links">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <p class="eyebrow">Information Systems &amp; Management — BINUS University, Jakarta</p>
+    <h1 class="hero__name">Vanessa Kamaniya<br>Hasan</h1>
+    <p class="hero__tagline">
+      I design interfaces people enjoy using, and dig into the data
+      behind why they work.
+    </p>
+
+    <ul class="status-tags">
+      <li class="tag tag--active">UI/UX Design</li>
+      <li class="tag tag--active">Data Science</li>
+      <li class="tag tag--active">Web/App Development</li>
+    </ul>
+
+    <div class="hero__cta">
+      <a class="btn btn--primary" href="#work">View work</a>
+      <a class="btn btn--ghost" href="#contact">Get in touch</a>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about" id="about">
+    <div class="about__media">
+      <img class="pfp" src="assets/pfp.jpeg" alt="Picture">
+    </div>
+
+    <div class="about__content">
+      <p class="section-label">01 About</p>
+      <h2>A bit about me</h2>
+      <p>
+        I'm a double-degree student in Information Systems &amp; Management
+        at BINUS University, currently on the TPKS Scholarship. My focus is
+        on understanding people through design and through data, I figure
+        out not just what an interface should look like, but why it works.
+      </p>
+      <p>
+        Over the past year I've designed end-to-end UI/UX case studies in
+        Figma, built and shipped real client websites during my internship
+        at Altus Logistics Services Indonesia, and built a full desktop
+        retail management system in Java with MySQL.
+      </p>
+      <ul class="about__facts">
+        <li><span>Languages</span>English, Indonesian (native), Mandarin (basic) · IELTS Academic 7.5</li>
+        <li><span>Currently exploring</span>UI/UX Design &amp; Data Science roles</li>
+        <li><span>Based in</span>Jakarta, Indonesia</li>
+      </ul>
+
+      <!-- TODO: replace with your actual CV file -->
+      <a class="btn btn--primary about__cv" href="assets/Vanessa_Kamaniya_Hasan_CV__English_.pdf" download>Download CV</a>
+    </div>
+  </section>
+
+  <!-- ============ WORK ============ -->
+  <section class="work" id="work">
+    <p class="section-label">02 Selected work</p>
+    <h2>My Projects</h2>
+
+    <div class="work__list">
+
+      <!-- Project: BeeNews -->
+      <article class="project">
+        <div class="project__mockup">
+          <img class= "demoui" src="assets/beenews_transparent.gif" alt="BeeNews UI Demo">
+        </div> 
+        <div class="project__info">
+          <p class="project__meta">UI/UX Case Study · Feb – Jun 2026</p>
+          <h3>BeeNews</h3>
+          <p>An integrated campus news platform concept that centralizes updates from student organizations, extracurriculars, and official announcements into one place. Includes user flows, wireframes, and a high-fidelity prototype with a focus on accessibility.</p>
+          <ul class="project__tags"><li>Figma</li><li>UX Research</li><li>Prototyping</li></ul>
+          <a class="link" href="https://www.figma.com/proto/WnZaqKNnqjPGFkOGM016w6/BeeNews?page-id=169%3A1398&node-id=169-1921&viewport=420%2C288%2C0.11&t=aE7G9hCLaQ4X0gsV-1&scaling=scale-down&content-scaling=responsive&starting-point-node-id=169%3A1399&show-proto-sidebar=1" target="_blank" rel="noopener">View prototype →</a>
+        </div>
+      </article>
+
+      <!-- Project: EVERWEAR -->
+      <article class="project project--reverse">
+        <div class="project__mockup">
+          <img class= "demoui" src="assets/everwear_transparent.gif" alt="Everwear UI Demo">
+        </div> 
+        <div class="project__info">
+          <p class="project__meta">UI/UX Case Study · Feb – Jun 2025</p>
+          <h3>EVERWEAR</h3>
+          <p>A luxury retail marketplace concept for new and pre-owned goods, with an integrated authentication system. Covers browsing, seller verification, and repair services, designed around an intuitive end-to-end information architecture.</p>
+          <ul class="project__tags"><li>Figma</li><li>Information Architecture</li><li>E-commerce</li></ul>
+          <a class="link" href="https://www.figma.com/proto/kakUChxwhVL3C2RnEX0NCn/EVERWEAR?node-id=45-1239&viewport=616%2C227%2C0.1&t=YSqY6FjARZIP35ur-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=45%3A1236&show-proto-sidebar=1&page-id=1%3A2" target="_blank" rel="noopener">View prototype →</a>
+        </div>
+      </article>
+
+      <!-- Project: Moners Creative -->
+      <article class="project">
+        <div class="project__mockup">
+          <img class= "desktopui" src="assets/monerscreative.png" alt="Moners Creative">
+        </div> 
+        <div class="project__info">
+          <p class="project__meta">Web Development · Internship, Altus Logistics</p>
+          <h3>Moners Creative</h3>
+          <p>A corporate website built with HTML, CSS, and JavaScript, developed and deployed during my internship to strengthen the client's digital presence.</p>
+          <ul class="project__tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <a class="link" href="https://monerscreative.com/" target="_blank" rel="noopener">Visit site →</a>
+        </div>
+      </article>
+
+      <!-- Project: Cakra Solusi Infotek -->
+      <article class="project project--reverse">
+        <div class="project__mockup">
+          <img class= "desktopui" src="assets/cakrasolusi.png" alt="Cakra Solusi">
+        </div> 
+        <div class="project__info">
+          <p class="project__meta">Web Development · Internship, Altus Logistics</p>
+          <h3>Cakra Solusi Infotek</h3>
+          <p>A responsive corporate website built with HTML, CSS, and JavaScript, with revisions implemented directly from stakeholder feedback.</p>
+          <ul class="project__tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Responsive Design</li></ul>
+          <a class="link" href="https://www.cakrasolusi.com/" target="_blank" rel="noopener">Visit site →</a>
+        </div>
+      </article>
+
+      <!-- Project: StepWise -->
+      <article class="project">
+        <div class="project__mockup">
+          <img class= "desktopui" src="assets/Stepwise.png" alt="Stepwise">
+        </div>
+        <div class="project__info">
+          <p class="project__meta">Software Project · Java &amp; MySQL · Dec 2024</p>
+          <h3>StepWise</h3>
+          <p>A desktop application for managing a shoe store, with MySQL database integration. Includes user authentication, a shopping cart and checkout flow, and automatic inventory synchronization — built using object-oriented programming principles.</p>
+          <ul class="project__tags"><li>Java</li><li>MySQL</li><li>OOP</li></ul>
+          <a class="link" href="https://github.com/van8san/StepWise" target="_blank" rel="noopener">View source on GitHub →</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="skills" id="skills">
+    <p class="section-label">03 Skills</p>
+    <h2>Tools I work with</h2>
+
+    <div class="skills__grid">
+      <div class="skills__group">
+        <h4>Design</h4>
+        <ul class="tag-list">
+          <li>Figma</li>
+          <li>Adobe Photoshop</li>
+          <li>Adobe Illustrator</li>
+          <li>Canva</li>
+        </ul>
+      </div>
+      <div class="skills__group">
+        <h4>Programming</h4>
+        <ul class="tag-list">
+          <li>Java</li>
+          <li>HTML / CSS</li>
+          <li>JavaScript</li>
+          <li>Python</li>
+          <li>SQL</li>
+        </ul>
+      </div>
+      <div class="skills__group">
+        <h4>Data &amp; Analytics</h4>
+        <ul class="tag-list">
+          <li>MySQL</li>
+          <li>Microsoft SQL Server</li>
+          <li>Tableau</li>
+          <li>IBM SPSS</li>
+        </ul>
+      </div>
+      <div class="skills__group">
+        <h4>Tools</h4>
+        <ul class="tag-list">
+          <li>GitHub</li>
+          <li>Docker</li>
+          <li>VS Code</li>
+          <li>Eclipse</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact" id="contact">
+    <p class="section-label">04 Contact</p>
+    <h2>Let's connect</h2>
+    <p class="contact__text">
+      I'm always open to new opportunities
+      and I'll do my best with what's given.
+    </p>
+    <div class="contact__links">
+      <a class="btn btn--primary" href="mailto:vanessakamaniya@gmail.com">Email me</a>
+      <a class="btn btn--ghost" href="https://linkedin.com/in/vanessa-kamaniya-hasan" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn btn--ghost" href="https://github.com/van8san" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Vanessa Kamaniya Hasan — Jakarta, Indonesia</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
